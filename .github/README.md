@@ -1,1 +1,1 @@
-# NNN suboptimal file system explorer
+# MMM (Mia's Minimal file Manager) suboptimal file system explorer
